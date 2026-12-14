@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Location &amp; Contact | Kape Ampayon</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="../index.html" class="logo">Kape Ampayon</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="menu.html">Menu &amp; Amenities</a></li>
+          <li><a href="contact.html" aria-current="page">Location &amp; Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="section container">
+    <h1>Visit Us &amp; Table Reservations</h1>
+    <p>Planning a group study session or small event? Check our hours or send a reservation inquiry below.</p>
+
+    <div class="contact-layout">
+      <section class="contact-info" aria-labelledby="store-heading">
+        <h2 id="store-heading">Store Details</h2>
+        <ul>
+          <li><strong>Address:</strong> Purok 3, National Highway, Brgy. Ampayon, Butuan City (Across CSU Main Gate)</li>
+          <li><strong>Email:</strong> hello@kapeampayon.example.ph</li>
+          <li><strong>Phone:</strong> (085) 555-0194</li>
+          <li><strong>Hours:</strong> Monday – Saturday, 7:30 AM – 10:00 PM | Sunday, 1:00 PM – 9:00 PM</li>
+        </ul>
+      </section>
+
+      <section class="contact-form-section" aria-labelledby="form-heading">
+        <h2 id="form-heading">Reserve a Study Table</h2>
+        <form action="#" method="get" class="inquiry-form">
+          <div class="form-group">
+            <label for="customer-name">Full Name (Required)</label>
+            <input type="text" id="customer-name" name="customer-name" required placeholder="e.g., Maria Santos">
+          </div>
+
+          <div class="form-group">
+            <label for="customer-email">Email Address (Required)</label>
+            <input type="email" id="customer-email" name="customer-email" required placeholder="e.g., maria@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="group-size">Group Size</label>
+            <select id="group-size" name="group-size">
+              <option value="1-2">1 – 2 Guests (Solo / Pair Table)</option>
+              <option value="3-5">3 – 5 Guests (Group Study Table)</option>
+              <option value="6+">6+ Guests (Patio Long Table)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Preferred Date, Time &amp; Notes (Required)</label>
+            <textarea id="notes" name="notes" rows="4" required placeholder="e.g., Tomorrow at 2:00 PM, need power outlet access..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary">Request Reservation</button>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Kape Ampayon Café (Hypothetical Student Project for ITE 10 – Section EMGO1).</p>
+    </div>
+  </footer>
+</body>
+</html>
